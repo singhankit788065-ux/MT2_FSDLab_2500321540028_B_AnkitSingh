@@ -8,7 +8,7 @@ const schema = buildSchema(`
   type Student {
     id: ID!
     name: String!
-    age: Int!
+    age: Int
     course: String!
   }
 

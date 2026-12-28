@@ -65,3 +65,5 @@ Invoke-RestMethod -Uri http://localhost:4000/graphql `
 
 It also supports looking up one student with `student(id: ID!)`. The server
 listens on loopback only (`127.0.0.1`) and can use a different port via `PORT`.
+The `age` field is nullable in query results so existing student records without
+an age can still be returned; new students must provide an age.
